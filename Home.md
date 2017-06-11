@@ -24,3 +24,6 @@ Selenium is a testing framework that allows test scripts to be made through reco
 
 #### **NPM**  
 Node package manager used as the default package manager for the JavaScript runtime environment, Node.js. The npm runs through the command lines and manages the dependencies for our application. 
+
+#### **JSHint**  
+Static code analysis tool for JavaScript. Detects errors and potential problems in JavaScript code. In order to enable/disable JSHint, go to gulp/shared/dist.js and uncomment/comment 'lint:server' and 'lint:client'.
