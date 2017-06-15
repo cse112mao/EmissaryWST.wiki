@@ -1,7 +1,7 @@
-![Emissary](https://40.media.tumblr.com/85fc2f3596db975796d77740cecaef6f/tumblr_o440us5LHF1rqkbduo1_250.png)
+![WaitLess](https://i.imgur.com/rz4vul2.png)
 ---
 
-[Emissary](https://emissaryws.herokuapp.com/) is a web application designed to streamline the check-in process for small businesses.  
+[WaitLess](https://emissaryws.herokuapp.com/) is a web application designed to streamline the check-in process for small businesses.  
 
 ---
 
